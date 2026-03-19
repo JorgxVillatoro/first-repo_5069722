@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\Desktop\\JORGE5069722\\PELICULAS5069722\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4F7028-1C59-4192-80CA-4D45D410D13B}|PELICULAS5069722.csproj|c:\\users\\mineducyt\\desktop\\jorge5069722\\peliculas5069722\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FE4F7028-1C59-4192-80CA-4D45D410D13B}|PELICULAS5069722.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": []
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "b323ee46-eb6c-4629-b34f-84a29bec59f0",
+        "Display": 0,
+        "X": 93,
+        "Y": 76,
+        "Width": 800,
+        "Height": 415,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\JORGE5069722\\PELICULAS5069722\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\JORGE5069722\\PELICULAS5069722\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T02:42:33.037Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
